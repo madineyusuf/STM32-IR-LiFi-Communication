@@ -4,7 +4,7 @@ A point-to-point wireless optical communication system built with two **STM32** 
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 ├── TX_Transmitter/          # PlatformIO project for the STM32 Transmitter (TX)
@@ -17,7 +17,7 @@ A point-to-point wireless optical communication system built with two **STM32** 
 
 ---
 
-## 🛠️ Hardware Components
+##  Hardware Components
 
 ### Transmitter (TX)
 * **Microcontroller:** STM32 development board 
@@ -36,7 +36,7 @@ A point-to-point wireless optical communication system built with two **STM32** 
 
 ---
 
-## 📡 Communication Protocol
+##  Communication Protocol
 
 To ensure reliable clock recovery and noise immunity without external clock lines, both boards share the following physical and framing parameters:
 
@@ -52,7 +52,7 @@ To ensure reliable clock recovery and noise immunity without external clock line
 
 ---
 
-## 🚀 Getting Started (PlatformIO)
+##  Getting Started (PlatformIO)
 
 1. **Install Tools:** Open **VS Code** with the **PlatformIO IDE** extension installed.
 2. **Open Project:**
@@ -66,6 +66,6 @@ To ensure reliable clock recovery and noise immunity without external clock line
 
 ---
 
-## 👥 Team Roles
-* **Transmitter (TX):** UART input handling, Manchester encoding, 20 kHz timer interrupt, and IR LED driver circuit.
-* **Receiver (RX):** Photodiode TIA & HPF analog front-end, 40 kHz ADC sampling, Manchester decoding, and UART terminal output.
+##  Team Roles
+* **Transmitter (TX)-Feyza Yavuz:** UART input handling, Manchester encoding, 20 kHz timer interrupt, and IR LED driver circuit.
+* **Receiver (RX)-Madina Yusupova:** Photodiode TIA & HPF analog front-end, 40 kHz ADC sampling, Manchester decoding, and UART terminal output.
