@@ -4,16 +4,13 @@ A point-to-point wireless optical communication system built with two **STM32** 
 
 ---
 
-##  Repository Structure
+## Project Structure & Status
 
-```text
-├── TX_Transmitter/          # PlatformIO project for the STM32 Transmitter (TX)
-├── RX_Receiver/             # PlatformIO project for the STM32 Receiver (RX)
-├── Hardware_Simulations/    # Circuit schematics and LTspice/Proteus simulations
-├── Docs/                    # Breadboard photos, signal captures, and final report
-└── README.md                # Project documentation and protocol specification
+- `Hardware_Simulations/` — Analog front-end simulations 
+- `RX_Receiver/` — PlatformIO project skeleton for STM32 Manchester receiver 
+- `TX_Transmitter/` — Transmitter firmware directory
+- `Docs/` — Project documentation and notes
 
-```
 
 ---
 
